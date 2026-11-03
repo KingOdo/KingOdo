@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm King, a Software Engineer. I develop applications & websites that are uselful to industries, making work easier and more exciting!
+I'm King, a Software Engineer. I develop applications that are useful to industries, making work easier and more exciting!
 
 Once I get an exciting idea, its highly possible i'll build it and ship it.
 
