@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi,
 
 I'm King, a Software Engineer. I develop applications that are useful to industries, making work easier and more exciting!
 
